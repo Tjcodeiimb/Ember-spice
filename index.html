@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ember & Spice Café | Durg, Chhattisgarh</title>
+  <meta name="description" content="Ember & Spice Café — Durg's finest specialty café serving artisan coffee, Indian fusion desserts, and wholesome bites in a warm, welcoming space."/>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ====== NAVBAR ====== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-icon">☕</span>
+        <span class="logo-text">Ember <span>&</span> Spice</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home"   class="nav-link">Home</a></li>
+        <li><a href="#about"  class="nav-link">About</a></li>
+        <li><a href="#menu"   class="nav-link">Menu</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+        <li><a href="#contact" class="nav-link nav-cta">Visit Us</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ====== HERO ====== -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow reveal-up">Est. 2019 · Durg, Chhattisgarh</p>
+      <h1 class="hero-heading reveal-up delay-1">Where Every Sip<br/><em>Tells a Story</em></h1>
+      <p class="hero-sub reveal-up delay-2">Artisan coffees, Indian fusion desserts &amp; wholesome bites — crafted with love in the heart of Durg.</p>
+      <div class="hero-btns reveal-up delay-3">
+        <a href="#menu" class="btn btn-primary">Explore Menu</a>
+        <a href="#contact" class="btn btn-outline">Book a Table</a>
+      </div>
+      <div class="hero-stats reveal-up delay-4">
+        <div class="stat"><strong>50+</strong><span>Menu Items</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>4.9★</strong><span>Google Rating</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><strong>5 Yrs</strong><span>Serving Durg</span></div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll Down</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ====== ABOUT ====== -->
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-images reveal-left">
+          <div class="img-big">
+            <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=700&q=80" alt="Ember & Spice Café interior" loading="lazy"/>
+          </div>
+          <div class="img-small">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=400&q=80" alt="Specialty coffee brewing" loading="lazy"/>
+          </div>
+          <div class="about-badge">
+            <span class="badge-year">2019</span>
+            <span class="badge-text">Year Founded</span>
+          </div>
+        </div>
+        <div class="about-text reveal-right">
+          <p class="section-tag">Our Story</p>
+          <h2 class="section-heading">More Than a Café —<br/>It's a Community</h2>
+          <p class="about-lead">Ember &amp; Spice was born from a simple dream: to create a space in Durg where great coffee meets the warmth of Indian hospitality.</p>
+          <p>Founded in 2019 by Priya Sharma, a passionate barista trained in Bangalore and Pune, the café blends international brewing techniques with local flavours. From our signature Masala Cold Brew to our beloved Gulab Jamun Cheesecake, every item on our menu carries a piece of Priya's journey.</p>
+          <p>Nestled in Civil Lines, Durg, we've grown from a 10-seat corner café into a beloved community hub — hosting open mics, book clubs, and weekend pop-ups while staying true to our roots: exceptional coffee, honest food, and genuine connection.</p>
+          <div class="about-features">
+            <div class="feature-item">
+              <div class="feature-icon">🌱</div>
+              <div><strong>Locally Sourced</strong><p>Ingredients from Chhattisgarh farms</p></div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">☕</div>
+              <div><strong>Specialty Roasts</strong><p>Single-origin beans, freshly roasted</p></div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">🍰</div>
+              <div><strong>House-Made Daily</strong><p>All desserts baked fresh each morning</p></div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">📶</div>
+              <div><strong>Work-Friendly</strong><p>Free Wi-Fi &amp; dedicated work zones</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== MENU ====== -->
+  <section class="menu section" id="menu">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-tag">What We Serve</p>
+        <h2 class="section-heading">Our Curated Menu</h2>
+        <p class="section-desc">Every item is crafted from scratch — from our hand-pulled espresso shots to our oven-fresh pastries.</p>
+      </div>
+      <div class="menu-tabs reveal-up">
+        <button class="tab-btn active" data-tab="coffee">☕ Coffee & Drinks</button>
+        <button class="tab-btn" data-tab="food">🍽️ Food & Desserts</button>
+        <button class="tab-btn" data-tab="specials">⭐ Chef's Specials</button>
+      </div>
+      <div class="menu-grid" id="menuGrid">
+        <!-- Populated by JS -->
+      </div>
+      <div class="menu-note reveal-up">
+        <p>🌿 All items available in vegan options on request &nbsp;|&nbsp; ✦ Prices inclusive of taxes</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== GALLERY ====== -->
+  <section class="gallery section" id="gallery">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-tag">Moments at Ember &amp; Spice</p>
+        <h2 class="section-heading">A Feast for the Eyes</h2>
+      </div>
+      <div class="gallery-grid reveal-up">
+        <div class="gallery-item gallery-large">
+          <img src="https://images.unsplash.com/photo-1513267048331-5611cad62e41?auto=format&fit=crop&w=800&q=80" alt="Café ambience" loading="lazy"/>
+          <div class="gallery-overlay"><span>Our Space</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=400&q=80" alt="Latte art" loading="lazy"/>
+          <div class="gallery-overlay"><span>Latte Art</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=400&q=80" alt="Chocolate cake" loading="lazy"/>
+          <div class="gallery-overlay"><span>Desserts</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1521017432531-fbd92d768814?auto=format&fit=crop&w=400&q=80" alt="Cold brew coffee" loading="lazy"/>
+          <div class="gallery-overlay"><span>Cold Brew</span></div>
+        </div>
+        <div class="gallery-item gallery-large">
+          <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?auto=format&fit=crop&w=800&q=80" alt="Café interior" loading="lazy"/>
+          <div class="gallery-overlay"><span>Evening Vibes</span></div>
+        </div>
+        <div class="gallery-item">
+          <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?auto=format&fit=crop&w=400&q=80" alt="Pastries" loading="lazy"/>
+          <div class="gallery-overlay"><span>Fresh Pastries</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== TESTIMONIALS ====== -->
+  <section class="testimonials section" id="testimonials">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-tag">What People Say</p>
+        <h2 class="section-heading">Loved by Durg</h2>
+      </div>
+      <div class="testimonial-track" id="testimonialTrack">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"Ember &amp; Spice has completely changed my mornings. The Masala Cold Brew is unlike anything I've had before — perfectly spiced and incredibly smooth. The cozy ambience makes it perfect for remote work too!"</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">RG</div>
+            <div><strong>Rahul Gupta</strong><span>Software Engineer, Durg</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"The Gulab Jamun Cheesecake is genuinely one of the most creative desserts I've ever tasted. Priya and her team put such thought into every item. I bring all my out-of-town friends here — it never disappoints!"</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">AS</div>
+            <div><strong>Ananya Singh</strong><span>Food Blogger, Bhilai</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"Best café in Chhattisgarh, no contest. The staff remembers your name, the coffee is consistently excellent, and the energy of the place is just warm and inviting. My go-to spot for client meetings!"</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">MK</div>
+            <div><strong>Manish Khatri</strong><span>Entrepreneur, Raipur</span></div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p>"I discovered Ember &amp; Spice during a weekend trip to Durg and ended up going three days in a row. The Cardamom Flat White and Millet Banana Bread combo is absolutely divine. Already planning my next visit!"</p>
+          <div class="reviewer">
+            <div class="reviewer-avatar">PN</div>
+            <div><strong>Preethi Nair</strong><span>Doctor, Raipur</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-controls">
+        <button class="t-btn" id="tPrev" aria-label="Previous">&#8592;</button>
+        <div class="t-dots" id="tDots"></div>
+        <button class="t-btn" id="tNext" aria-label="Next">&#8594;</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== CONTACT ====== -->
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="section-header reveal-up">
+        <p class="section-tag">Find Us</p>
+        <h2 class="section-heading">Come Say Hello</h2>
+        <p class="section-desc">Reserve a table, ask us anything, or just come in — we always have a cup ready for you.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-form-wrap reveal-left">
+          <h3>Send Us a Message</h3>
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="name">Full Name *</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required />
+                <span class="form-error" id="nameError"></span>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" placeholder="your@email.com" required />
+                <span class="form-error" id="emailError"></span>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" />
+              </div>
+              <div class="form-group">
+                <label for="subject">Subject *</label>
+                <select id="subject" name="subject" required>
+                  <option value="">Select a topic</option>
+                  <option value="booking">Table Booking</option>
+                  <option value="catering">Catering Enquiry</option>
+                  <option value="event">Private Event</option>
+                  <option value="feedback">Feedback</option>
+                  <option value="other">Other</option>
+                </select>
+                <span class="form-error" id="subjectError"></span>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell us how we can help you..." required></textarea>
+              <span class="form-error" id="messageError"></span>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="submitBtn">
+              <span class="btn-text">Send Message ✦</span>
+              <span class="btn-loading" style="display:none">Sending…</span>
+            </button>
+            <div class="form-success" id="formSuccess">
+              <div class="success-icon">✓</div>
+              <p><strong>Thank you!</strong> Your message has been received. We'll get back to you within 24 hours.</p>
+            </div>
+          </form>
+        </div>
+        <div class="contact-info reveal-right">
+          <h3>Visit Us</h3>
+          <div class="info-cards">
+            <div class="info-card">
+              <div class="info-icon">📍</div>
+              <div>
+                <strong>Address</strong>
+                <p>12, Civil Lines, Near Railway Station<br/>Durg, Chhattisgarh — 491001</p>
+              </div>
+            </div>
+            <div class="info-card">
+              <div class="info-icon">🕐</div>
+              <div>
+                <strong>Opening Hours</strong>
+                <p>Monday – Friday: 8:00 AM – 10:00 PM<br/>Saturday – Sunday: 8:00 AM – 11:00 PM</p>
+              </div>
+            </div>
+            <div class="info-card">
+              <div class="info-icon">📞</div>
+              <div>
+                <strong>Phone &amp; Email</strong>
+                <p><a href="tel:+919876543210">+91 98765 43210</a><br/><a href="mailto:hello@emberandspice.in">hello@emberandspice.in</a></p>
+              </div>
+            </div>
+            <div class="info-card">
+              <div class="info-icon">📱</div>
+              <div>
+                <strong>Follow Us</strong>
+                <div class="social-links">
+                  <a href="#" class="social-link">Instagram</a>
+                  <a href="#" class="social-link">Facebook</a>
+                  <a href="#" class="social-link">Zomato</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="map-embed">
+            <iframe
+              src="https://www.openstreetmap.org/export/embed.html?bbox=81.26,21.17,81.30,21.21&layer=mapnik&marker=21.190,81.280"
+              title="Ember & Spice Café Location"
+              loading="lazy"
+              allowfullscreen>
+            </iframe>
+            <a href="https://www.google.com/maps/search/Civil+Lines,+Durg,+Chhattisgarh" target="_blank" class="map-link">Open in Google Maps ↗</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ====== FOOTER ====== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="nav-logo footer-logo">
+            <span class="logo-icon">☕</span>
+            <span class="logo-text">Ember <span>&</span> Spice</span>
+          </a>
+          <p>Your favourite café in the heart of Durg — brewing happiness since 2019.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram">📸</a>
+            <a href="#" aria-label="Facebook">👍</a>
+            <a href="#" aria-label="Twitter">🐦</a>
+          </div>
+        </div>
+        <div class="footer-nav">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#menu">Our Menu</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-nav">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#menu">Dine In</a></li>
+            <li><a href="#contact">Table Booking</a></li>
+            <li><a href="#contact">Catering</a></li>
+            <li><a href="#contact">Private Events</a></li>
+            <li><a href="#menu">Takeaway</a></li>
+          </ul>
+        </div>
+        <div class="footer-newsletter">
+          <h4>Stay in the Loop</h4>
+          <p>Get notified about new menu items, events &amp; special offers.</p>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" placeholder="your@email.com" required />
+            <button type="submit">Subscribe</button>
+          </form>
+          <p class="footer-note">🔒 No spam, ever. Unsubscribe anytime.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2024 Ember &amp; Spice Café. All rights reserved. | Durg, Chhattisgarh</p>
+        <p>Designed with ☕ and love in India</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
